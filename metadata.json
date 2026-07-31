@@ -1,0 +1,6 @@
+{
+  "name": "NetDocs",
+  "description": "Cheat sheet y referencia rápida de configuración de redes Cisco IOS (CCNA 200-301).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
